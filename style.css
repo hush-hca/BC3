@@ -1,0 +1,11 @@
+/* style.css */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif; /* 기본 글꼴 설정 */
+    color: white; /* 텍스트 색상을 흰색으로 설정 */
+    /* 배경 영상을 위해 body를 화면 전체에 채웁니다 */
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden; /* 스크롤바가 생기는 것을 방지 */
+}
